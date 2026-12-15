@@ -18,5 +18,5 @@ a multi purpose discord bot (private repo).
 **[valorant tracker](https://github.com/jynite/valorant-tracker)**<br>
 shows you everyone in your match (rank, peak, k/d, hs%) while you're still in agent select. runs locally off the riot client.
 
-**[the crucible](https://github.com/jynite/The-Crucible-Writing-System-For-Claude)**<br>
-claude skills that take a story from an idea to a first draft. it's [forsonny's project](https://github.com/forsonny/The-Crucible-Writing-System-For-Claude), i just maintain my own fork of it.
+**[kiln](https://github.com/jynite/kiln)**<br>
+a claude code plugin that takes a fantasy novel from an idea to a first draft. planning, outlining, writing, and editing.
