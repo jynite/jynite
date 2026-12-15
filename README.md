@@ -8,7 +8,7 @@
 one library for manga, comics, novels, and anime. built-in readers, imports, and tracker sync.
 
 **[sympathy.club](https://sympathy.club)**<br>
-member profiles, the ivory dashboard, and an apparel shop.
+a home for your online self. custom-themed pages with live discord presence, spotify, anime lists, and valorant stats. invite-only club membership, plus the shop and ivory's dashboard.
 
 **ivory**<br>
 the discord bot behind the site (private repo).
