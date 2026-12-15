@@ -1,7 +1,5 @@
 <img src="assets/banner.svg" width="100%" alt="hey, i'm sajit. i build things for the internet....sometimes">
 
-<p align="center"><a href="https://www.youtube.com/@sajityaps">youtube</a></p>
-
 ## things i made
 
 <p>
