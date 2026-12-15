@@ -3,10 +3,10 @@
 ## things i made
 
 <p>
-  <a href="https://quicksave.lol"><img src="assets/quicksave.svg?v=2" width="49%" alt="quicksave: the media tracker, rebuilt."></a>
-  <a href="https://sympathy.club"><img src="assets/sympathy.svg?v=2" width="49%" alt="sympathy.club: my clothing brand."></a>
+  <a href="https://quicksave.lol"><img src="assets/quicksave.svg?v=3" width="49%" alt="quicksave: the media tracker, rebuilt."></a>
+  <a href="https://sympathy.club"><img src="assets/sympathy.svg?v=3" width="49%" alt="sympathy.club: my clothing brand."></a>
 </p>
 <p>
-  <img src="assets/ivory.svg?v=2" width="49%" alt="ivory: a multi purpose discord bot.">
-  <a href="https://github.com/jynite/kiln"><img src="assets/kiln.svg?v=2" width="49%" alt="kiln: a plugin for writing novels with llms."></a>
+  <img src="assets/ivory.svg?v=3" width="49%" alt="ivory: a multi purpose discord bot.">
+  <a href="https://github.com/jynite/kiln"><img src="assets/kiln.svg?v=3" width="49%" alt="kiln: a plugin for writing novels with llms."></a>
 </p>
