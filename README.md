@@ -2,10 +2,10 @@
 
 <p align="center"><a href="https://www.youtube.com/@sajityaps">youtube</a></p>
 
-## things i make
+## things i made
 
 <p>
-  <a href="https://quicksave.lol"><img src="assets/quicksave.svg" width="49%" alt="quicksave: the media tracker, rebuilt. with a link-in-bio built in."></a>
+  <a href="https://quicksave.lol"><img src="assets/quicksave.svg" width="49%" alt="quicksave: the media tracker, rebuilt."></a>
   <a href="https://sympathy.club"><img src="assets/sympathy.svg" width="49%" alt="sympathy.club: my clothing brand."></a>
 </p>
 <p>
