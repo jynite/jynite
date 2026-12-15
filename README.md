@@ -4,6 +4,9 @@
 
 ## working on
 
+**[quicksave](https://quicksave.lol)**<br>
+one library for manga, comics, novels, and anime. built-in readers, imports, and tracker sync.
+
 **[sympathy.club](https://sympathy.club)**<br>
 member profiles, the ivory dashboard, and an apparel shop.
 
