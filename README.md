@@ -1,22 +1,14 @@
 <img src="assets/banner.svg" width="100%" alt="hey, i'm sajit. i build things for the internet....sometimes">
 
-[youtube](https://www.youtube.com/@sajityaps)
+<p align="center"><a href="https://www.youtube.com/@sajityaps">youtube</a></p>
 
-## working on
+## things i make
 
-**[quicksave](https://quicksave.lol)**<br>
-a media tracker with a link-in-bio built in. save what you watch and read, show it off on your profile. an anilist/mal competitor that stays compatible with both. also where ivory gets controlled from.
-
-**[sympathy.club](https://sympathy.club)**<br>
-the clothing brand. shop and limited drops.
-
-**ivory**<br>
-a multi purpose discord bot (private repo).
-
-## open source
-
-**[valorant tracker](https://github.com/jynite/valorant-tracker)**<br>
-shows you everyone in your match (rank, peak, k/d, hs%) while you're still in agent select. runs locally off the riot client.
-
-**[kiln](https://github.com/jynite/kiln)**<br>
-a claude code plugin that takes a novel in any genre from an idea to a first draft. planning, outlining, writing, and editing.
+<p>
+  <a href="https://quicksave.lol"><img src="assets/quicksave.svg" width="49%" alt="quicksave: the media tracker, rebuilt. with a link-in-bio built in."></a>
+  <a href="https://sympathy.club"><img src="assets/sympathy.svg" width="49%" alt="sympathy.club: my clothing brand."></a>
+</p>
+<p>
+  <img src="assets/ivory.svg" width="49%" alt="ivory: a multi purpose discord bot.">
+  <a href="https://github.com/jynite/kiln"><img src="assets/kiln.svg" width="49%" alt="kiln: a plugin for writing novels with llms."></a>
+</p>
