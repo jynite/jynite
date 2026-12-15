@@ -11,7 +11,7 @@ a media tracker with a link-in-bio built in. save what you watch and read, show 
 the clothing brand. shop and limited drops.
 
 **ivory**<br>
-the discord bot behind the sympathizers community (private repo).
+a multi purpose discord bot (private repo).
 
 ## open source
 
