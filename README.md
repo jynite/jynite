@@ -5,13 +5,13 @@
 ## working on
 
 **[quicksave](https://quicksave.lol)**<br>
-one library for manga, comics, novels, and anime. built-in readers, imports, and tracker sync.
+a media tracker with a link-in-bio built in. save what you watch and read, show it off on your profile. an anilist/mal competitor that stays compatible with both. also where ivory gets controlled from.
 
 **[sympathy.club](https://sympathy.club)**<br>
-a home for your online self. custom-themed pages with live discord presence, spotify, anime lists, and valorant stats. invite-only club membership, plus the shop and ivory's dashboard.
+the clothing brand. shop and limited drops.
 
 **ivory**<br>
-the discord bot behind the site (private repo).
+the discord bot behind the sympathizers community (private repo).
 
 ## open source
 
