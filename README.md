@@ -19,4 +19,4 @@ a multi purpose discord bot (private repo).
 shows you everyone in your match (rank, peak, k/d, hs%) while you're still in agent select. runs locally off the riot client.
 
 **[kiln](https://github.com/jynite/kiln)**<br>
-a claude code plugin that takes a fantasy novel from an idea to a first draft. planning, outlining, writing, and editing.
+a claude code plugin that takes a novel in any genre from an idea to a first draft. planning, outlining, writing, and editing.
